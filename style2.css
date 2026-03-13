@@ -1,0 +1,199 @@
+/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo da página */
+body{
+    background: linear-gradient(135deg, #6a8cff, #9dd6ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Título */
+h1{
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 40px;
+}
+
+/* Formulário */
+form{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Labels */
+label{
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Inputs */
+input, select{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Efeito ao clicar */
+input:focus, select:focus{
+    border-color: #6a8cff;
+}
+
+/* Botão */
+button{
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6a8cff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #4f6de0;
+}
+
+/* Área dos cards */
+#cards{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 80%;
+}
+
+/* Card do quarto */
+#cards .quartos{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+#cards .quartos:hover{
+    transform: scale(1.05);
+}
+
+#cards p{
+    margin: 5px 0;
+}/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo da página */
+body{
+    background: linear-gradient(135deg, #6a8cff, #9dd6ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Título */
+h1{
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 40px;
+}
+
+/* Formulário */
+form{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Labels */
+label{
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Inputs */
+input, select{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Efeito ao clicar */
+input:focus, select:focus{
+    border-color: #6a8cff;
+}
+
+/* Botão */
+button{
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6a8cff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #4f6de0;
+}
+
+/* Área dos cards */
+#cards{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 80%;
+}
+
+/* Card do quarto */
+#cards .quartos{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+#cards .quartos:hover{
+    transform: scale(1.05);
+}
+
+#cards p{
+    margin: 5px 0;
+}
